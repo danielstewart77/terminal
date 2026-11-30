@@ -1,3 +1,5 @@
+> **This repository is archived (29 November 2026) and read-only.** Its code now lives inside [hive-mind](https://github.com/danielstewart77/hive-mind), at [`modules/terminal`](https://github.com/danielstewart77/hive-mind/tree/master/modules/terminal). Make changes there; history, issues and pull requests here stay readable.
+
 # terminal
 
 Standalone browser terminal for the hive mind, served at
